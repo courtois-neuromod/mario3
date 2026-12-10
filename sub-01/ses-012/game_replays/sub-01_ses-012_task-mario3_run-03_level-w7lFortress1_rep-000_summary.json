@@ -8,7 +8,7 @@
     "IndexGlobal": 301,
     "IndexLevel": 3,
     "Phase": "practice",
-    "Outcome": "failed/timeout",
+    "Outcome": "failed",
     "Duration": 181.6477789040732,
     "FrameCount": 10917,
     "ScoreGained": 8710,

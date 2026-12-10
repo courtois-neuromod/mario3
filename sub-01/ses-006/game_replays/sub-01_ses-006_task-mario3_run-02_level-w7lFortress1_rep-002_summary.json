@@ -8,7 +8,7 @@
     "IndexGlobal": 190,
     "IndexLevel": 2,
     "Phase": "discovery",
-    "Outcome": "failed/timeout",
+    "Outcome": "failed",
     "Duration": 192.31336709474013,
     "FrameCount": 11558,
     "ScoreGained": 9510,
